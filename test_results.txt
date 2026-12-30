@@ -1,0 +1,20 @@
+test_coverage_duplicate (test_radar.Tests.test_coverage_duplicate) ... ok
+test_duplicate_not_dropped (test_radar.Tests.test_duplicate_not_dropped) ... ok
+test_empty_complete_is_zero (test_radar.Tests.test_empty_complete_is_zero) ... ok
+test_fields (test_radar.Tests.test_fields) ... ok
+test_incomplete_and_recovery (test_radar.Tests.test_incomplete_and_recovery) ... ok
+test_iso_53 (test_radar.Tests.test_iso_53) ... ok
+test_mismatch_unavailable (test_radar.Tests.test_mismatch_unavailable) ... ok
+test_missing_week_no_shift (test_radar.Tests.test_missing_week_no_shift) ... ok
+test_params (test_radar.Tests.test_params) ... ok
+test_scheduled (test_radar.Tests.test_scheduled) ... ok
+test_small_minimum_real (test_radar.Tests.test_small_minimum_real) ... ok
+test_spike (test_radar.Tests.test_spike) ... ok
+test_stable (test_radar.Tests.test_stable) ... ok
+test_svg_and_no_overwrite (test_radar.Tests.test_svg_and_no_overwrite) ... ok
+test_threshold_equal_and_over (test_radar.Tests.test_threshold_equal_and_over) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.006s
+
+OK
